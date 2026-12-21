@@ -40,6 +40,7 @@ Debian My Way is my personal installation guide for setting up Debian GNU/Linux 
     - [Docker Engine](#docker-engine)
     - [Node.js](#nodejs)
     - [Flatpak](#flatpak)
+- [License](#license)
 - [Contact](#contact)
 
 ## Post-Installation
@@ -678,6 +679,10 @@ guide](https://docs.docker.com/engine/install/debian/).
 For installation instructions and Flathub configuration on Debian,
 follow the official [Flatpak setup guide for
 Debian](https://flathub.org/en/setup/Debian).
+
+## License
+
+Distributed under the MIT license. See [LICENSE](LICENSE.md) for more information.
 
 ## Contact
 
