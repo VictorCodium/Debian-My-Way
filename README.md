@@ -682,7 +682,7 @@ Debian](https://flathub.org/en/setup/Debian).
 
 ## License
 
-Distributed under the MIT license. See [LICENSE](LICENSE.md) for more information.
+Distributed under the MIT license. See [LICENSE](LICENSE) for more information.
 
 ## Contact
 
